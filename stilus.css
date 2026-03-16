@@ -1,0 +1,79 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f2f4f7;
+  margin: 0;
+}
+.tarolo {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* header */
+header {
+  text-align: center;
+  border-bottom: 3px solid #2b5c9c;
+  margin-bottom: 20px;
+}
+h1 {
+  color: #2b5c9c;
+  letter-spacing: 2px;
+}
+
+/* sectionok */
+.atlageletkor {
+  font-weight: bold;
+  text-align: center;
+  margin: 15px 0px;
+}
+.szures, .rendezes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin: 15px 0;
+}
+button {
+  background-color: #e9f0f8;
+  border: 1px solid #2b5c9c;
+  border-radius: 20px;
+  cursor: pointer;
+  padding: 8px 14px;
+}
+
+/* article/kartyak */
+.allat-kartyak {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+.kartya-oszlop {
+  flex: 0 0 calc(25% - 20px);
+}
+.kartya {
+  background-color: white;
+  border: 2px solid #2b5c9c;
+  border-radius: 10px;
+  box-shadow: 0 5px 5px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+  height: 100%;
+}
+.kartya-kep {
+  width: 100%;
+  display: block;
+  padding: 10px 20px 0px 20px;
+}
+.kartya-tartalom {
+  padding: 5px 20px 5px 20px;
+  font-size: 14px;
+  margin: 0px;
+}
+.kartya-fajnev {
+  color: #2b5c9c;
+  margin: 20px 20px 0px 20px;
+}
